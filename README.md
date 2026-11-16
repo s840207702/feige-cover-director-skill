@@ -20,6 +20,30 @@
 
 和我之前开源的 [feige-cover-design-skill](https://github.com/s840207702/feige-cover-design-skill)（标题驱动、6 概念提示词、多比例适配）是两套不同的流程，可以并存。
 
+## 真实封面案例
+
+每一张都是从那一期内容里长出来的点子，不是固定模板：
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="./examples/feipai-3x4.jpg" alt="非拍提词器上线 3:4 封面" width="100%">
+      <br><strong>《非拍》提词器上线</strong>
+      <br><sub>讲提词器，就让大字从手机屏幕里长出来；橙色是产品品牌色。</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./examples/agent-skill-editing-3x4.jpg" alt="Agent Skill 网感剪辑 3:4 封面" width="100%">
+      <br><strong>Agent Skill 网感剪辑</strong>
+      <br><sub>讲剪辑，就拿剪刀把大字“剪辑”剪开，长纸条卷下来。</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./examples/grok-bot-beginner-3x4.jpg" alt="Grok Bot 新手入门教学 3:4 封面" width="100%">
+      <br><strong>Grok Bot 新手入门</strong>
+      <br><sub>讲“一人公司”，手里就是一把写着岗位的员工卡。</sub>
+    </td>
+  </tr>
+</table>
+
 ## 工作流程
 
 1. **写本期简报**：内容的意思、观众为什么想点、只属于这期的东西、意象清单、要避开的样子。
