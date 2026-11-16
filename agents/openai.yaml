@@ -1,0 +1,6 @@
+interface:
+  display_name: "封面总策划"
+  short_description: "每期从内容重新构思，发散不同类型构图，用 Codex 出图，选定后精修并高清定稿"
+  default_prompt: "使用 $封面总策划 为这条内容提炼一句话，写本期简报，发散多种不同类型的封面构图并出图。"
+policy:
+  allow_implicit_invocation: true

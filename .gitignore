@@ -1,0 +1,9 @@
+.DS_Store
+# 个人参考照、放大模型和产物都不提交
+persona/*
+!persona/.gitkeep
+models/*
+!models/.gitkeep
+covers/
+outputs/
+*.log
