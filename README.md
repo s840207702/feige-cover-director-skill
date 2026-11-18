@@ -26,20 +26,27 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="./examples/feipai-3x4.jpg" alt="非拍提词器上线 3:4 封面" width="100%">
       <br><strong>《非拍》提词器上线</strong>
       <br><sub>讲提词器，就让大字从手机屏幕里长出来；橙色是产品品牌色。</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="./examples/agent-skill-editing-3x4.jpg" alt="Agent Skill 网感剪辑 3:4 封面" width="100%">
       <br><strong>Agent Skill 网感剪辑</strong>
       <br><sub>讲剪辑，就拿剪刀把大字“剪辑”剪开，长纸条卷下来。</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="./examples/grok-bot-beginner-3x4.jpg" alt="Grok Bot 新手入门教学 3:4 封面" width="100%">
       <br><strong>Grok Bot 新手入门</strong>
       <br><sub>讲“一人公司”，手里就是一把写着岗位的员工卡。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./examples/github-beginner-3x4.jpg" alt="GitHub 自媒体小白入门 3:4 封面" width="100%">
+      <br><strong>GitHub 自媒体小白入门</strong>
+      <br><sub>讲新手入门，就让人轻松倚着一个大大的 GitHub 标志，先把距离感拿掉。</sub>
     </td>
   </tr>
 </table>
